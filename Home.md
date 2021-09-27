@@ -6,7 +6,7 @@ https://docs.microsoft.com/en-us/azure/machine-learning/how-to-deploy-and-where?
 
 Deploying a Hyperdrive experiment can be found [here](https://github.com/Azure/MachineLearningNotebooks/blob/master/how-to-use-azureml/ml-frameworks/scikit-learn/train-hyperparameter-tune-deploy-with-sklearn/train-hyperparameter-tune-deploy-with-sklearn.ipynb)
 
-[Notebook](https://github.com/Azure/MachineLearningNotebooks/blob/master/how-to-use-azureml/deployment/deploy-to-local/register-model-deploy-local-advanced.ipynb) to local deployment
+[Notebook](https://github.com/Azure/MachineLearningNotebooks/blob/master/how-to-use-azureml/deployment/deploy-to-local/register-model-deploy-local-advanced.ipynb) to local deployment. This is the notebook I primarily used for the experiment.
 
 A [tutorial](https://github.com/microsoft/MLHyperparameterTuning) on saving best model
  
