@@ -11,5 +11,7 @@ Deploying a Hyperdrive experiment can be found [here](https://github.com/Azure/M
 [Notebook](https://github.com/Azure/MachineLearningNotebooks/blob/master/how-to-use-azureml/deployment/deploy-to-local/register-model-deploy-local-advanced.ipynb) to local deployment. This is the notebook I primarily used for the experiment.
 
 A [tutorial](https://github.com/microsoft/MLHyperparameterTuning) on saving best model
+
+A [notebook] (https://github.com/jwood803/AzureMLExamples/blob/master/Register%20and%20Deploy.ipynb) with a [Youtube tutorial] (https://www.youtube.com/watch?v=5P9VjdaV8J4) describes how you can easily deploy a model on Azure. This is the source I used primarily to set up my model and deploy it. 
  
 A tutorial on creating a more detailed [scoring script](https://docs.microsoft.com/en-us/azure/machine-learning/how-to-deploy-advanced-entry-script) when deploying models. 
