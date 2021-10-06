@@ -6,11 +6,15 @@ A tutorial on choosing the correct `primary_metric` can be found [here](https://
 
 A tutorial on choosing the correct `bandit_policy` can be found [here](https://docs.microsoft.com/en-us/python/api/azureml-train-core/azureml.train.hyperdrive.banditpolicy?view=azure-ml-py#definition)
 
+An [article](https://towardsdatascience.com/regularization-in-machine-learning-76441ddcf99a) explaining regularization is, assisted in discussing the choice for the `regularization_strength` metric
+
 An example of [deploying a model](https://docs.microsoft.com/en-us/azure/machine-learning/how-to-deploy-and-where?tabs=python#define-a-deployment-configuration) on Azure will assist with handling the concepts and process.
 
 Deploying a Hyperdrive experiment can be found [here](https://github.com/Azure/MachineLearningNotebooks/blob/master/how-to-use-azureml/ml-frameworks/scikit-learn/train-hyperparameter-tune-deploy-with-sklearn/train-hyperparameter-tune-deploy-with-sklearn.ipynb)
 
 [Notebook](https://github.com/Azure/MachineLearningNotebooks/blob/master/how-to-use-azureml/deployment/deploy-to-local/register-model-deploy-local-advanced.ipynb) to local deployment. This is the notebook I primarily used for the experiment.
+
+An [article](https://towardsdatascience.com/cross-validation-in-machine-learning-72924a69872f) explaining cross-validation is, assisted in discussing the choice for the `cross_validation` metric in the AutoML experiment
 
 A [tutorial](https://github.com/microsoft/MLHyperparameterTuning) on saving best model
  
